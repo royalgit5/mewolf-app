@@ -1,0 +1,1722 @@
+{
+  "version": "2.0.38",
+  "date": "2026-12-25",
+  "highlights": [
+    "3D Chess for 4 players: play solo or in 2 vs 2 teams, with friends or Quick Match",
+    "3D Chess: bigger warriors, a zoomed fight on every capture, pinch to zoom and Full view",
+    "Fixed: the room no longer gets stuck when you enter while Snow Drops fall",
+    "Fixed: double words on the Lucky Dice and Mystery Box buttons",
+    "More fixes and improvements"
+  ],
+  "apk": {
+    "version": "2.0.38"
+  },
+  "history": [
+    {
+      "version": "2.0.37",
+      "date": "2026-12-25",
+      "highlights": [
+        "3D Chess on Home: warriors that fight, sounds, music, mic chat, ratings and a bot to practise with",
+        "Family Lucky Dice: roll for prizes, with a Mystery Box and a Jackpot",
+        "Snow Drops and Treasure Rain boxes can now be given in chats and in the family",
+        "Unsend a message until the other person has seen it",
+        "Jackaroo: swipe up on your partner and hold to see their cards",
+        "Jackaroo: an opening card comes by the third hand at the latest",
+        "Guess My Drawing: games start properly, and there is an Exit button at the end",
+        "Rooms: every update now shows who did it",
+        "Seat Grab button now shows for everyone in the room",
+        "Snow Drops: fast drops are a little easier to catch",
+        "Smoother rooms, gifts and games",
+        "App improvements"
+      ]
+    },
+    {
+      "version": "2.0.36",
+      "date": "2026-12-24",
+      "highlights": [
+        "New gift: Christmas Eve. Your first 5 are free!",
+        "Merry Christmas frame, free in your Inventory until 1 January",
+        "Chess on Home: play online, invite a friend, climb the Leaderboard",
+        "Chess: new Midnight and Marble themes, 3D pieces and a bigger board",
+        "New game: Guess My Drawing, with levels and a Leaderboard",
+        "Jackaroo: moving 4 back now moves one stone only",
+        "Soccer and Carrom: every shot shows again after Play Again",
+        "App improvements"
+      ]
+    },
+    {
+      "version": "2.0.35",
+      "date": "2026-12-24",
+      "highlights": [
+        "New Christmas look on Home, in Light and Dark Mode",
+        "Home: new Leaderboard with the Daily Celebrity, and new game tiles",
+        "Inventory: your items, Shop, BFF Tags and Store in one place",
+        "Chats: drag a chat up to pin it, with a new search and menu",
+        "New look for Chats, Family and Community",
+        "One simple Share and Invite sheet everywhere",
+        "Room invites now expire after 10 minutes",
+        "Seat Grab: once you are seated, move to any free seat",
+        "New levels for BFF partners and for spending coins",
+        "Family: Fund in wolf coins, and Deputies can now make Admins",
+        "Snow Drops: fast and slow drops fall together",
+        "Friends: see who visited you in the new Visitors tab",
+        "Avatar frames now show in full",
+        "App improvements"
+      ]
+    },
+    {
+      "version": "2.0.34",
+      "date": "2026-12-23",
+      "highlights": [
+        "New gifts: Flute Fairy, Champagne, Diamond Ring, Music Vibes, Birthday Cake and D Watch",
+        "Family Vault now opens from the family chat",
+        "Soccer: bigger ground, and an easier match against the bot",
+        "Jackaroo: better opening cards",
+        "Game window stays steady while you play",
+        "Christmas look in Dark Mode",
+        "App improvements"
+      ]
+    },
+    {
+      "version": "2.0.33",
+      "date": "2026-12-22",
+      "highlights": [
+        "App Improvements",
+        "New Soccer Look",
+        "Seat Grab",
+        "Support PK",
+        "New Chat, Family and Community look"
+      ]
+    },
+    {
+      "version": "2.0.32",
+      "date": "2026-12-21",
+      "highlights": [
+        "Major bug fixes"
+      ]
+    },
+    {
+      "version": "2.0.31",
+      "date": "2026-12-21",
+      "highlights": [
+        "Smoother full-screen Moments. Swipe up or down to move through up to three cards at once."
+      ]
+    },
+    {
+      "version": "2.0.30",
+      "date": "2026-12-21",
+      "highlights": [
+        "Gift combo: big gifts now play again in full, and once more the moment you let go of COMBO",
+        "A big glimpse of your gift while you combo, instead of the small icon",
+        "Gifts start instantly, without the short freeze",
+        "Contribute a gift: new Type B for full films with sound (portrait 9:16, 5 to 9 seconds), with clear messages if something is wrong"
+      ]
+    },
+    {
+      "version": "2.0.29",
+      "date": "2026-12-21",
+      "highlights": [
+        "Bug and fixes"
+      ]
+    },
+    {
+      "version": "2.0.28",
+      "date": "2026-12-20",
+      "highlights": [
+        "Jackaroo improvements"
+      ]
+    },
+    {
+      "version": "2.0.27",
+      "date": "2026-12-20",
+      "highlights": [
+        "Jackaroo improvements"
+      ]
+    },
+    {
+      "version": "2.0.26",
+      "date": "2026-12-20",
+      "highlights": [
+        "New game: Jackaroo! Team up 2v2, bring all your stones home and outsmart the other pair.",
+        "Talk while you play: mic, speaker, team chat and gifts right on the table.",
+        "Quick match, invite your crew or open it inside a voice room.",
+        "Daily, weekly and all-time leaderboards for the cleanest card battles.",
+        "Chats: swipe a message to reply, and send gifts right from the chat",
+        "Room invites now wait in your chats, one tap away from notifications",
+        "Add a user as a friend to start a chat",
+        "Song player: Loop, Repeat and Shuffle for the whole room",
+        "A new celebration when your room levels up",
+        "Carrom: new board design, everyone's pocketed coins on the board's edge, new foul and queen rules, calmer speed",
+        "Family levels now use gold from the Family Fund, with the balance shown",
+        "Force break a tag with 5,000 wolf coins",
+        "Treasure Rain and Snow Drops no longer fall together",
+        "Locked rooms ask for the code first, and room popups stay inside the room"
+      ]
+    },
+    {
+      "version": "2.0.25",
+      "date": "2026-12-20",
+      "highlights": [
+        "New avatar frame: Cursed Goddess, found in your family's 300K weekly chest",
+        "Gift uploads: clearer messages that tell you what to fix in your video",
+        "Bug fixes and improvements"
+      ]
+    },
+    {
+      "version": "2.0.24",
+      "date": "2026-12-19",
+      "highlights": [
+        "Turf War: smoother with friends, and gold is taken only after players connect",
+        "Gift earnings: see how often each of your gifts was sent and claim your coins in My Contributions",
+        "Gift uploads: easier messages, and the app fixes more videos by itself",
+        "Family chests: every chosen member now gets a reward",
+        "Couple rings at 4,000 Guard points",
+        "Room, voice and game fixes"
+      ]
+    },
+    {
+      "version": "2.0.23",
+      "date": "2026-12-19",
+      "highlights": [
+        "New character emote"
+      ]
+    },
+    {
+      "version": "2.0.22",
+      "date": "2026-12-19",
+      "highlights": [
+        "Performance improvements",
+        "App fixes"
+      ]
+    },
+    {
+      "version": "2.0.21",
+      "date": "2026-12-18",
+      "highlights": [
+        "Major bug fixes"
+      ]
+    },
+    {
+      "version": "2.0.20",
+      "date": "2026-12-18",
+      "highlights": [
+        "App Reward System"
+      ]
+    },
+    {
+      "version": "2.0.19",
+      "date": "2026-12-18",
+      "highlights": [
+        "Family Improvements"
+      ]
+    },
+    {
+      "version": "2.0.18",
+      "date": "2026-12-18",
+      "highlights": [
+        "Family Improvements"
+      ]
+    },
+    {
+      "version": "2.0.17",
+      "date": "2026-12-18",
+      "highlights": [
+        "Gift Contribution Improvements"
+      ]
+    },
+    {
+      "version": "2.0.16",
+      "date": "2026-12-17",
+      "highlights": [
+        "New Family Rewards and Daily Activities",
+        "Family Gacha and Treasure Chests",
+        "Family Shop and Exclusive Rewards",
+        "Family War, Steal and Barrier",
+        "Family Levels, Rankings and Season Pass",
+        "Performance improvements and bug fixes"
+      ]
+    },
+    {
+      "version": "2.0.15",
+      "date": "2026-12-17",
+      "highlights": [
+        "New BFF Chests in Auction rooms: send Wolf Coin gifts to your BFF partner to open 3 treasure chests",
+        "New BFF Levels: every Wolf Coin gift between BFF partners raises your BFF level",
+        "New CP & BFF Tags page on profiles",
+        "Room settings now open in one simple sheet",
+        "New game pictures on Home",
+        "Auction room fixes: arrows now hit the right seat and gift animations land on the right profile"
+      ]
+    },
+    {
+      "version": "2.0.14",
+      "date": "2026-12-17",
+      "highlights": [
+        "New Auction Hall theme for Auction rooms",
+        "Bid from anywhere with the new floating bid bubble in Auction rooms",
+        "Item Sold animation now plays only once",
+        "Gift window in Auction rooms now matches the regular gift window",
+        "Gift messages no longer show decimal numbers",
+        "All entrance effects now play at the same size and timing",
+        "New 3D games carousel on Home"
+      ]
+    },
+    {
+      "version": "2.0.13",
+      "date": "2026-12-17",
+      "highlights": [
+        "Gift Combo Improvements",
+        "Introducing My Contributions",
+        "Gift Creator Rewards",
+        "Easier Gift Video Uploads",
+        "Automatic Background Removal"
+      ]
+    },
+    {
+      "version": "2.0.12",
+      "date": "2026-12-17",
+      "highlights": [
+        "Gift Combo Improvements",
+        "Introducing My Contributions",
+        "Gift Creator Rewards"
+      ]
+    },
+    {
+      "version": "2.0.11",
+      "date": "2026-12-16",
+      "highlights": [
+        "Turf War: a 3D character for every colour (Dog, Cat, Bunny, Fox, Bear). They turn every way, swing their arms and legs, and move their ears and tails while running.",
+        "Turf War: your colour, and with it your character, is random in every match.",
+        "Turf War: friends who join can also tap + to invite their own friends.",
+        "Turf War: running over a trail cuts it instantly on every phone, even from inside your own land."
+      ]
+    },
+    {
+      "version": "2.0.10",
+      "date": "2026-12-16",
+      "highlights": [
+        "Major update: Turf War is now realtime with friends. Land, cuts and players show instantly and move smoothly.",
+        "Turf War: Invite Friends. Up to 5 players; empty seats get bots and the game starts right away.",
+        "Turf War: matches are now 6 minutes on a smaller ground, and players move a little faster.",
+        "Gift combo: one steady banner that stays while the COMBO button shows, with the counter going up live."
+      ]
+    },
+    {
+      "version": "2.0.9",
+      "date": "2026-12-16",
+      "highlights": [
+        "Every COMBO tap plays a new gift animation; your previous one leaves after 1 second. With 5 on screen, they all clear and the new one starts fresh.",
+        "Turf War: your land gets a different colour in every match."
+      ]
+    },
+    {
+      "version": "2.0.8",
+      "date": "2026-12-16",
+      "highlights": [
+        "Mic, speaker, chat, emote, gift and menu buttons work while the COMBO button is showing.",
+        "Sending the same big gift again: the previous animation shows for 1 second, then the new one plays over it."
+      ]
+    },
+    {
+      "version": "2.0.7",
+      "date": "2026-12-16",
+      "highlights": [
+        "New game: Turf War. Find it at the top of Games on Home.",
+        "Play with 5 players for 10 minutes: leave your land, draw a trail and come back to claim everything inside. Run over a trail to send that player back home. The most land wins.",
+        "Pick one of 6 cute 3D characters. Entry is 100 gold: 1st wins 60% and 2nd wins 40% of the pot. Bots join if 5 players are not found in 7 seconds.",
+        "Talk with mic and speaker, or send quick chat messages, while you play."
+      ]
+    },
+    {
+      "version": "2.0.6",
+      "date": "2026-12-16",
+      "highlights": [
+        "Gift combos are smoother: while you combo a gift, its banner counter climbs and the animation does not restart on every tap.",
+        "One banner per combo, with the count climbing in it.",
+        "COMBO sends at the same steady speed whether you tap or hold.",
+        "Gift animations play behind the bottom bar and the gift window, so everyone can keep sending gifts.",
+        "Treasure Rain is pure luck now: items go to lucky people, coins are shared by luck at the end, and an empty chest shows Hard Luck.",
+        "Snow Drops fall faster, stay inside the screen, and your result shows right after the last drop.",
+        "A new profile photo shows in the room at once."
+      ]
+    },
+    {
+      "version": "2.0.5",
+      "date": "2026-12-15",
+      "highlights": [
+        "New: Snow Drops. Get a pack in Shop → Snow Drop, then send it from the gift window's Package (Instant, 30 secs or 1 min). Wolf coin drops fall for everyone in the room; catch as many as you can.",
+        "Treasure Rain: everyone can open every chest, and every chest gives a reward or a share of the coins.",
+        "Gifts: when you send again, your previous animation makes way for the new one, and gifts from different people play together.",
+        "COMBO now works for every gift.",
+        "Gift wall: the Sent tab is private now. Only you can see it.",
+        "Majestic Snowfall entrance: no sound, and its banner is fully visible.",
+        "Party Popper gift: new burst sound when it pops."
+      ]
+    },
+    {
+      "version": "2.0.4",
+      "date": "2026-12-15",
+      "highlights": [
+        "Majestic Snowfall entrance: smaller, the reindeer stand in the middle of the screen, it fades out gently and the wind sound starts with it."
+      ]
+    },
+    {
+      "version": "2.0.3",
+      "date": "2026-12-15",
+      "highlights": [
+        "New gift: Party Popper, for 699 wolf coins.",
+        "Majestic Snowfall entrance is new: reindeer pull a sleigh banner across the room with snow and wind.",
+        "Gift combo: the sender banner sits under the seats, a second sender stacks below it, and the count zooms on every hit.",
+        "Holding COMBO no longer skips gifts, and Galaxy Ship combos play without sound.",
+        "Gift window: every tab shows gold gifts first, then wolf coin gifts, cheapest first."
+      ]
+    },
+    {
+      "version": "2.0.2",
+      "date": "2026-12-15",
+      "highlights": [
+        "New entrance: Majestic Snowfall. Snow and wind sweep the room and ice settles on every seat. 30% chance in every Rare Treasure chest, 6 days.",
+        "Gift window: new Starter, Elite and Luxury tabs, smaller gift icons and a quantity list.",
+        "Gift combo: a light vibration and a MEGA COMBO message in chat at 30, 75, 150, 300, 500, 1000 and 2000.",
+        "Galaxy Ship is bigger."
+      ]
+    },
+    {
+      "version": "2.0.1",
+      "date": "2026-12-15",
+      "highlights": [
+        "New gift: Fury Commando, for 129,999 wolf coins.",
+        "New gift: Galaxy Ship, for 300 wolf coins.",
+        "Gift combo: after sending a gift, tap or hold COMBO to keep sending it. The count climbs on the sender banner.",
+        "Mic, speaker and chat buttons now work while a gift animation is playing."
+      ]
+    },
+    {
+      "version": "2.0.0",
+      "date": "2026-12-15",
+      "highlights": [
+        "New gift: Pearl Fountain, for 34,999 gold.",
+        "New gift: DJ Cyber Stage, for 5,999 wolf coins.",
+        "New gift: Sakura Tree, for 2,999 wolf coins.",
+        "Future Sports Car is now a burning car with a new live animation, for 49,999 gold.",
+        "New Wolf entrance in Shop, for 4,999 wolf coins. Anyone can buy it.",
+        "Card Masters: new card dealing, +2 stacking, a strict 15-second turn and smarter wolves.",
+        "Seats stay fixed in every type of room when you change seats.",
+        "When the partner seat is turned off, the person on it gets up at once.",
+        "Charms, guards and activeness now show round numbers, without decimals.",
+        "Gift window: balance, quantity and Send are on one line again.",
+        "Fixed the moving square behind the owner's photo after the owner leaves.",
+        "Umbrella Love and I Am in Love gifts are removed."
+      ]
+    },
+    {
+      "version": "1.99.13",
+      "date": "2026-12-14",
+      "highlights": [
+        "Mic echo fix."
+      ]
+    },
+    {
+      "version": "1.99.12",
+      "date": "2026-12-14",
+      "highlights": [
+        "Mic echo fix.",
+        "Room creation fix.",
+        "Song and video volume now follow your phone's media volume."
+      ]
+    },
+    {
+      "version": "1.99.11",
+      "date": "2026-12-14",
+      "highlights": [
+        "New gift: Rose Wings, for 3,999 wolf coins."
+      ]
+    },
+    {
+      "version": "1.99.8",
+      "date": "2026-12-14",
+      "highlights": [
+        "Critical Fixes"
+      ]
+    },
+    {
+      "version": "1.99.7",
+      "date": "2026-12-14",
+      "highlights": [
+        "Smaller app size.",
+        "Battery and performance improvements.",
+        "Big gift and proposal animations now download once, when you open the app."
+      ]
+    },
+    {
+      "version": "1.99.6",
+      "date": "2026-12-14",
+      "highlights": [
+        "Card Masters new forest theme.",
+        "Store and wolf coin improvements.",
+        "Room settings and song player improvements.",
+        "Video room mic fix."
+      ]
+    },
+    {
+      "version": "1.99.5",
+      "date": "2026-12-13",
+      "highlights": [
+        "Gifting improvements.",
+        "Major app fixes."
+      ]
+    },
+    {
+      "version": "1.99.4",
+      "date": "2026-12-13",
+      "highlights": [
+        "Major app fixes."
+      ]
+    },
+    {
+      "version": "1.99.3",
+      "date": "2026-12-13",
+      "highlights": [
+        "Mic fixes.",
+        "Gifting improvements.",
+        "Video room improvements.",
+        "Song Report."
+      ]
+    },
+    {
+      "version": "1.99.2",
+      "date": "2026-12-13",
+      "highlights": [
+        "Mic fixes."
+      ]
+    },
+    {
+      "version": "1.99.1",
+      "date": "2026-12-13",
+      "highlights": [
+        "Discover tab improvements.",
+        "Moment upload photo fix."
+      ]
+    },
+    {
+      "version": "1.99.0",
+      "date": "2026-12-13",
+      "highlights": [
+        "Turn on 3D Moments in Settings or Discover. Swipe slowly for one card or flick through up to four.",
+        "Start your next swipe right away. Wide photos and videos now fit a landscape card.",
+        "See up to two lines of likes and the latest comment. Tap a card for the full conversation.",
+        "Find app updates at the top of Home. You can retry a failed download from the same bar."
+      ]
+    },
+    {
+      "version": "1.98.0",
+      "date": "2026-12-13",
+      "highlights": [
+        "Discover: optional 3D Moment cards switch with a quick flick or a slow drag.",
+        "Turn on the new card effect with the 3D cards toggle; it starts off and gives a haptic at the switch."
+      ]
+    },
+    {
+      "version": "1.97.0",
+      "date": "2026-12-12",
+      "highlights": [
+        "Phoenix Ring proposal with its own animation in rooms",
+        "Phoenix Ring now active for 6999 wolf coins",
+        "Congratulations popup when the proposal gets Yes always"
+      ]
+    },
+    {
+      "version": "1.96.9",
+      "date": "2026-12-12",
+      "highlights": [
+        "Ring proposal in rooms",
+        "Blue Gem Ring now active for 1999 wolf coins",
+        "Proposal animation with rounded faded border"
+      ]
+    },
+    {
+      "version": "1.96.8",
+      "date": "2026-12-12",
+      "highlights": [
+        "Ring proposal in rooms",
+        "Blue Gem Ring now active for 1999 wolf coins"
+      ]
+    },
+    {
+      "version": "1.96.7",
+      "date": "2026-12-12",
+      "highlights": [
+        "Entrance fix"
+      ]
+    },
+    {
+      "version": "1.96.6",
+      "date": "2026-12-12",
+      "highlights": [
+        "Entrance fix"
+      ]
+    },
+    {
+      "version": "1.96.5",
+      "date": "2026-12-12",
+      "highlights": [
+        "Entrance"
+      ]
+    },
+    {
+      "version": "1.96.4",
+      "date": "2026-12-12",
+      "highlights": [
+        "App changes"
+      ]
+    },
+    {
+      "version": "1.96.3",
+      "date": "2026-12-12",
+      "highlights": [
+        "App changes"
+      ]
+    },
+    {
+      "version": "1.96.2",
+      "date": "2026-12-12",
+      "highlights": [
+        "Major fixes"
+      ]
+    },
+    {
+      "version": "1.96.1",
+      "date": "2026-12-11",
+      "highlights": [
+        "Major bug fixes"
+      ]
+    },
+    {
+      "version": "1.96.0",
+      "date": "2026-12-11",
+      "highlights": [
+        "Phone notifications while Mewolf is minimized, with a Push Notifications switch in Settings",
+        "Red dot on Discover when new moments arrive",
+        "New Store packs: 1 Wolf Coin = 600 Gold, with bonus coins on bigger packs",
+        "Wolf Coins now look like Gold everywhere (no blue background)",
+        "Home: Gold and Wolf Coins share one spot with a flip button; gift windows show Wolf Coins on top and Gold below",
+        "Chats: Groups is now Community, with community tiles and search",
+        "Room songs show on the lock screen with song details and who played it",
+        "Card Masters: new 4 Player Invite mode with friends, Gold or Free, and closer games",
+        "Rankings: tap any Room or Family to open it",
+        "Home: new live Family Feed; the Early Access banner is gone"
+      ]
+    },
+    {
+      "version": "1.95.1",
+      "date": "2026-12-11",
+      "highlights": [
+        "Major app Improvements"
+      ]
+    },
+    {
+      "version": "1.95.0",
+      "date": "2026-12-11",
+      "highlights": [
+        "Wolves are now called Wolf Coins everywhere, and Wolf Coin items have a blue background",
+        "Family chat gift window shows your Wolf Coins, and gift receivers get Wolf Coins",
+        "Song bubble in rooms shows the player's rotating photo and \"Played by username\"",
+        "Auction tags and seat invites now update for everyone in real time",
+        "Tag connection line now sits behind the frame",
+        "The light cord is back on Home",
+        "Tasks, Friends and Store tiles now have their own colours"
+      ]
+    },
+    {
+      "version": "1.94.0",
+      "date": "2026-12-11",
+      "highlights": [
+        "Wolves: a new premium currency with its own wolf coin, shown next to your Gold",
+        "New Store: buy Gold and Wolves (payments coming soon)",
+        "Umbrella, Mystic Wave and DreamPalace gifts, Inferno Fire Ring, Royal Palace theme and Rare Treasure now use Wolves",
+        "Room entry: everyone now sees \"X entered\" instantly",
+        "Seat changes (including the Auction partner seat) show to everyone in real time",
+        "BFF tags from Auction or Inventory now show instantly in Voice and Video rooms",
+        "Users who closed the app no longer stay stuck in the room",
+        "Treasure Rain: chests fall all the way down, your tap animation is only yours, and the results land in chat as soon as the rain ends",
+        "Low-end device mode now pauses looping animations; the Dark Mode switch is in Settings (pull cord removed)"
+      ]
+    },
+    {
+      "version": "1.93.6",
+      "date": "2026-12-11",
+      "highlights": [
+        "Introducing VIP! Become VIP Elite or VIP Gold from Shop → VIP",
+        "Free 3-day VIP trial: VIP Elite gives 49,999 gold, VIP Gold gives 99,999 gold",
+        "VIP members get a shining VIP title on their profile, and their name glows red (Elite) or gold (Gold) across the app",
+        "VIP Elite can upgrade to VIP Gold",
+        "Room themes now last 7 days and add up with every purchase or claim: Royal Palace for VIP Gold, Blossom Month for VIP Elite. Time left shows in room settings",
+        "Treasure Rain: catch up to 3 in every treasure box, Hard Luck boxes, a clear final popup, and everyone's catches listed in the room chat",
+        "Room chat: send a photo straight from your camera",
+        "Shop: the bottom tab bar has arrows and no longer slides into other pages"
+      ]
+    },
+    {
+      "version": "1.93.5",
+      "date": "2026-12-11",
+      "highlights": [
+        "New in Shop: Room themes. Buy the Royal Palace theme for your voice room for 60,000 gold (room owners only)",
+        "Royal Palace: butterflies fly around the hall, glowing winged stands sit under the seats, and the theme now reaches the bottom of the screen",
+        "New room theme Blossom Month: swaying rose wreaths on the seats, colourful butterflies and falling petals. Unlock it free by having a BFF tag or ring with 5 users",
+        "Music player: new Solo mode next to the heart. Whoever played the song can turn it on to listen alone",
+        "Ranking page: animated Champion, Runner-up and Elite frames for the Popularity top 3",
+        "Majestic Dragon Ring is now in Shop → Engagement, and its dragon breathes fire",
+        "Home ranking card shows bigger photos, and Notifications has the Home background",
+        "Profile: lighter, colourful tiles, and changing your profile photo works again"
+      ]
+    },
+    {
+      "version": "1.93.4",
+      "date": "2026-12-10",
+      "highlights": [
+        "Games tiles on Home now move, with a shining border; Card Masters has its card fan icon back",
+        "New: Majestic Dragon Ring in Shop → Family Events. Reach 35,000 family activeness in a week and the top member wins it",
+        "Ranking page: brighter top-3 area with matching colours in light and dark mode",
+        "Celebrity: daily top users shown as photo tiles with the date",
+        "Home ranking tiles shine with new colours"
+      ]
+    },
+    {
+      "version": "1.93.3",
+      "date": "2026-12-10",
+      "highlights": [
+        "New Games tiles on Home",
+        "New frames for top 3 in Rankings, Rooms and Family, and on the Ranking page",
+        "Profile: colourful tiles, Family tile shows deputy admins, Protect tile cleaner",
+        "Room seats stay correct when you come back to the app",
+        "\"Name entered\" shows the moment someone joins a room",
+        "No more mic echo after a phone or WhatsApp call",
+        "Video rooms: tags, hearts and rings fit the small seats",
+        "Auction: the Partnership winner is no longer moved to the partner seat"
+      ]
+    },
+    {
+      "version": "1.93.2",
+      "date": "2026-12-10",
+      "highlights": [
+        "Major App Bug Fixes"
+      ]
+    },
+    {
+      "version": "1.93.1",
+      "date": "2026-12-10",
+      "highlights": [
+        "Major App Bug Fixes"
+      ]
+    },
+    {
+      "version": "1.93.0",
+      "date": "2026-12-10",
+      "highlights": [
+        "Major App Bug Fixes"
+      ]
+    },
+    {
+      "version": "1.92.0",
+      "date": "2026-12-09",
+      "highlights": [
+        "Treasure Rain: buy Basic, Advanced or Rare treasure packs in Shop and start them in a voice room",
+        "Tap the falling chests to win gold, avatar frames, couple rings and gift cards",
+        "Rare pack always holds 2 Mahakaal frames",
+        "Gift window has a new Package tab for your packs and gift cards",
+        "Inferno frame is now 7 days in Shop, buying again adds 7 days",
+        "Chess and Carrom rooms open on the game board, never the voice seats first"
+      ]
+    },
+    {
+      "version": "1.91.2",
+      "date": "2026-12-09",
+      "highlights": [
+        "Voice echo fix and a High quality Audio switch in room settings",
+        "Compact room settings, video queue for YouTube songs",
+        "Locked room passkey enters as soon as you type the 4th digit",
+        "Moment owners can comment on their own moments",
+        "Family gifts now give charms and count in rankings",
+        "Auction Partnership Complete fix",
+        "Chess and Carrom rooms open straight on the game board",
+        "Family chat gift animation stops when you leave the chat"
+      ]
+    },
+    {
+      "version": "1.91.0",
+      "date": "2026-12-09",
+      "highlights": [
+        "Voice echo fix and a High quality Audio switch in room settings",
+        "Compact room settings, video queue for YouTube songs",
+        "Locked room passkey enters as soon as you type the 4th digit",
+        "Moment owners can comment on their own moments",
+        "Family gifts now give charms and count in rankings",
+        "Auction Partnership Complete fix",
+        "Chess and Carrom rooms open straight on the game board",
+        "Family chat gift animation stops when you leave the chat"
+      ]
+    },
+    {
+      "version": "1.90.0",
+      "date": "2026-12-08",
+      "highlights": [
+        "Locked rooms for friends only",
+        "Locked rooms and the people in them show only to friends",
+        "A small lock on Online Users who are in a locked room"
+      ]
+    },
+    {
+      "version": "1.89.0",
+      "date": "2026-12-08",
+      "highlights": [
+        "Lock room Fix"
+      ]
+    },
+    {
+      "version": "1.88.0",
+      "date": "2026-12-08",
+      "highlights": [
+        "New snowflakes on Home",
+        "Ice snowflakes falling on Home (blue in light mode, white in dark mode)"
+      ]
+    },
+    {
+      "version": "1.87.0",
+      "date": "2026-12-08",
+      "highlights": [
+        "Major app fixes",
+        "Snowflakes falling on Home (blue in light mode, white in dark mode)",
+        "Rankings cards now shine along the edges"
+      ]
+    },
+    {
+      "version": "1.86.0",
+      "date": "2026-12-08",
+      "highlights": [
+        "Homepage look",
+        "Mixed-colour tiles with soft shadows on Home",
+        "Pull the cord on Home to switch between dark and light mode",
+        "Tap a photo in the Rankings deck to open that profile, room or family",
+        "Online Users now sit under Explore: tap to join, hold to see their card",
+        "Open Rooms on Home in soft new colours",
+        "A daily Refer & Earn reminder"
+      ]
+    },
+    {
+      "version": "1.85.0",
+      "date": "2026-12-08",
+      "highlights": [
+        "Game fixes",
+        "Card Masters: voice chat is louder, game sounds go quiet while someone talks",
+        "Card Masters: bigger player photos and cards, scattered pile, arrows inside the table",
+        "Carrom and Chess on Home take you straight into a room with the game",
+        "Refer & Earn in Settings: get 20,000 gold for every friend who joins",
+        "New Home look with snowfall and fresh tile colours",
+        "Banned accounts are logged out with a clear message on the login screen"
+      ]
+    },
+    {
+      "version": "1.84.0",
+      "date": "2026-12-08",
+      "highlights": [
+        "Major App fixes",
+        "Clear messages when the internet connection fails, instead of technical errors",
+        "Following a friend into a room no longer says they left when the check fails",
+        "Profile page tiles on the website"
+      ]
+    },
+    {
+      "version": "1.83.0",
+      "date": "2026-12-08",
+      "highlights": [
+        "Major App fixes",
+        "Profile: Moments, Gift Wall, BFF, Protect, Family, Add, Voice and Chat as tiles",
+        "Gift wall opens instantly; one profile open at a time",
+        "Room profile card: bond box next to level and role",
+        "Home rankings as a swipeable card deck; red dot on Discover for new friend moments",
+        "Fixed endless loading for Online Users and opening rooms"
+      ]
+    },
+    {
+      "version": "1.82.0",
+      "date": "2026-12-08",
+      "highlights": [
+        "Major app fixes",
+        "Home: today's top 3 in Popularity, Rooms and Family, swipe between them",
+        "Rooms: any member can invite friends, mic button in the mini window, levels up to 50",
+        "Family levels up to 20, full numbers for gold, charms and activeness",
+        "Photos open full screen, swipe down to close; new blue notifications",
+        "Daily task: finish 1 Card Masters game for 3,000 gold"
+      ]
+    },
+    {
+      "version": "1.81.4",
+      "date": "2026-12-08",
+      "highlights": [
+        "Card Masters: tap any player at the table to see their card with title, matches, wins, losses and win rate",
+        "Card Masters: a Wild or +4 floods the table with the chosen colour, with its own sound",
+        "Card Masters: swipe a card up, or pull it a little out of your hand, to play it",
+        "Card Masters: a campfire, a tent and a howling wolf pair at the den, mic and speaker always at hand"
+      ]
+    },
+    {
+      "version": "1.81.3",
+      "date": "2026-12-07",
+      "highlights": [
+        "Card Masters: cards are dealt from the deck at the start, then the game clock starts",
+        "Card Masters: the table sits in the middle; the deck moves above your avatar and shakes when you need to draw",
+        "Card Masters: drag a card to the middle to play it, closer hand cards and a fiery Wild +4",
+        "Online Users now show \"In Card Masters\" for players in a game"
+      ]
+    },
+    {
+      "version": "1.81.2",
+      "date": "2026-12-07",
+      "highlights": [
+        "Card Masters fixes: bigger cards and direction arrows in the colour in play",
+        "Card Masters: Dugu pops up for LAST CARD, and you can catch players who forget it (+2)",
+        "Card Masters: lively voice callouts and new background music"
+      ]
+    },
+    {
+      "version": "1.81.1",
+      "date": "2026-12-07",
+      "highlights": [
+        "Card Masters: the game starts right after matching",
+        "Card Masters: taps no longer reach the home screen behind it",
+        "Dugu: a quicker 3-second wave and a new howl sound"
+      ]
+    },
+    {
+      "version": "1.81.0",
+      "date": "2026-12-07",
+      "highlights": [
+        "New game: Card Masters, a 4-player card game"
+      ]
+    },
+    {
+      "version": "1.80.0",
+      "date": "2026-12-07",
+      "highlights": [
+        "Meet your new character Dugu"
+      ]
+    },
+    {
+      "version": "1.79.0",
+      "date": "2026-12-07",
+      "highlights": [
+        "Bug Fixes",
+        "Room Improvements",
+        "Family Gift Rewards"
+      ]
+    },
+    {
+      "version": "1.78.1",
+      "date": "2026-12-07",
+      "highlights": [
+        "Wolf Chat Fix",
+        "Better Screen Fit",
+        "PK Fixes"
+      ]
+    },
+    {
+      "version": "1.78.0",
+      "date": "2026-12-07",
+      "highlights": [
+        "Welcome Bonus",
+        "Room Fixes",
+        "Earn Gold by Uploading Songs"
+      ]
+    },
+    {
+      "version": "1.77.2",
+      "date": "2026-12-07",
+      "highlights": [
+        "Bug Fixes"
+      ]
+    },
+    {
+      "version": "1.77.1",
+      "date": "2026-12-07",
+      "highlights": [
+        "Major Bug Fixes"
+      ]
+    },
+    {
+      "version": "1.77.0",
+      "date": "2026-12-06",
+      "highlights": [
+        "New gift: Wolf Rules"
+      ]
+    },
+    {
+      "version": "1.76.0",
+      "date": "2026-12-06",
+      "highlights": [
+        "Check out Rings in Shop"
+      ]
+    },
+    {
+      "version": "1.75.2",
+      "date": "2026-12-06",
+      "highlights": [
+        "Auction bug fixes",
+        "Starry Rooftop is the default Auction theme, any room owner can apply it",
+        "Wolf chat always pinned on top of your chats"
+      ]
+    },
+    {
+      "version": "1.75.1",
+      "date": "2026-12-06",
+      "highlights": [
+        "Wolf chat: app messages, BFF and song reviews in one chat",
+        "Carrom: slide strip behind the striker, Auto mode, live aim",
+        "Auction: themed sofas, 6 new staff scenes, BFF tag for partners",
+        "Empty rooms stop games, auction and music when everyone leaves",
+        "In-app updates, Google sign-in, Champion Frame glow removed"
+      ]
+    },
+    {
+      "version": "1.75.0",
+      "date": "2026-12-06",
+      "highlights": [
+        "Major bug fixes"
+      ]
+    },
+    {
+      "version": "1.74.1",
+      "date": "2026-12-06",
+      "highlights": [
+        "Carrom: drag the striker, foul returns coins, 6 board designs",
+        "Family chat avatar menu: faster, profile opens"
+      ]
+    },
+    {
+      "version": "1.74.0",
+      "date": "2026-12-06",
+      "highlights": [
+        "Auction bidding on web, same as the app",
+        "Song player with seek, volume and playlist",
+        "Family ranking: daily, weekly and all time",
+        "Voice notes download before play, @ tag popup above the chat box"
+      ]
+    },
+    {
+      "version": "1.73.0",
+      "date": "2026-12-06",
+      "highlights": [
+        "Family on web: gifts, photos, member stats",
+        "Tap a family member avatar for Profile or Gift",
+        "New Voice tab and glass tab bar on web"
+      ]
+    },
+    {
+      "version": "1.72.7",
+      "date": "2026-12-06",
+      "highlights": [
+        "Song requests for managers with play preview"
+      ]
+    },
+    {
+      "version": "1.72.6",
+      "date": "2026-12-06",
+      "highlights": [
+        "Bug fixes"
+      ]
+    },
+    {
+      "version": "1.72.5",
+      "date": "2026-12-06",
+      "highlights": [
+        "Auction bug fixes"
+      ]
+    },
+    {
+      "version": "1.72.4",
+      "date": "2026-12-05",
+      "highlights": [
+        "Auction open for everyone: anyone can bid, BFF tag holders can take the partner seat, faster bid paddle and a new Item Sold sequence."
+      ]
+    },
+    {
+      "version": "1.72.3",
+      "date": "2026-12-05",
+      "highlights": [
+        "New auction animations: golden bid paddle and the gavel Item Sold screen, with sounds."
+      ]
+    },
+    {
+      "version": "1.72.2",
+      "date": "2026-12-05",
+      "highlights": [
+        "Auction bug fixes."
+      ]
+    },
+    {
+      "version": "1.72.1",
+      "date": "2026-12-05",
+      "highlights": [
+        "Auction bug fixes."
+      ]
+    },
+    {
+      "version": "1.72.0",
+      "date": "2026-12-05",
+      "highlights": [
+        "Auction room Bidding: set a relation and a gift, 3-2-1 start, bid +1 / +5 / +10 and an Item Sold screen.",
+        "Auction room Partnership: bid for a BFF tag with a gift pack; the winner takes the partner seat.",
+        "Top 3 bidders sit on the VIP seats, with new auction sounds and animations."
+      ]
+    },
+    {
+      "version": "1.71.0",
+      "date": "2026-12-05",
+      "highlights": [
+        "Auction room: pull the hanging cord to switch the spotlight, plus Auction / Partnership tabs.",
+        "Play a free bot in Tic Tac Toe and Soccer when no player is found.",
+        "Invite friends from a new popup; invites now notify your friend.",
+        "Shop tabs: Avatar Frame, Engagement, VIP and Red Packet.",
+        "Smoother tab bar swiping, game sounds and bug fixes."
+      ]
+    },
+    {
+      "version": "1.70.1",
+      "date": "2026-12-05",
+      "highlights": [
+        "New Voice tab look and feel."
+      ]
+    },
+    {
+      "version": "1.70.0",
+      "date": "2026-12-05",
+      "highlights": [
+        "Major bug fixes."
+      ]
+    },
+    {
+      "version": "1.69.0",
+      "date": "2026-12-05",
+      "highlights": [
+        "Slider bug fixes."
+      ]
+    },
+    {
+      "version": "1.68.0",
+      "date": "2026-12-05",
+      "highlights": [
+        "Slider bug fixes."
+      ]
+    },
+    {
+      "version": "1.67.0",
+      "date": "2026-12-05",
+      "highlights": [
+        "Major bug fixes."
+      ]
+    },
+    {
+      "version": "1.66.0",
+      "date": "2026-12-05",
+      "highlights": [
+        "New tab bar: a soft see-through glass bar with a new Discover compass. The tab you pick pops up in a zoomed bubble that swipes across, and in dark mode it glows amber."
+      ]
+    },
+    {
+      "version": "1.65.0",
+      "date": "2026-12-05",
+      "highlights": [
+        "Major bug fixes."
+      ]
+    },
+    {
+      "version": "1.64.0",
+      "date": "2026-12-05",
+      "highlights": [
+        "Rooms: your mic keeps working when you switch to another app, and clearing the app from recents now leaves the room.",
+        "Rooms: Join and Follow are remembered on every device. Unfollowing or unjoining also removes your admin role in that room.",
+        "Room chat sits in a soft see-through box, with slightly bigger text, smaller gift cards, and a chat bar that matches your keyboard.",
+        "Room Users: swipe left or right to switch tabs. Contributors now opens at a fixed height and scrolls inside.",
+        "Songs: YouTube, Library and Favorite are now separate tabs. Library and Favorite are coming soon.",
+        "Profile: your latest 3 moments in one row, a smaller Gift Wall where your top 3 gifts take turns, and a new BFF Tags box (coming soon).",
+        "Gift Wall: each gift shows once with how many times you received it. Tap it to see everyone who sent it, from most gold to least.",
+        "Friends: tap a sent request again to cancel it, and tap Friends on the Friends page to delete a friend.",
+        "The Mewolf name now has husky grey and white colours, in light and dark mode."
+      ]
+    },
+    {
+      "version": "1.63.0",
+      "date": "2026-12-05",
+      "highlights": [
+        "chai-fy is now Mewolf: a new name, a new purple app icon and a logo animation every time the app opens.",
+        "Home: the Mewolf name shines from left to right, and an animated husky that blinks, twitches its ears and pants takes the place of the tea cup."
+      ]
+    },
+    {
+      "version": "1.62.0",
+      "date": "2026-12-04",
+      "highlights": [
+        "PK battles (Android app): the glowing spark in the middle of the score bar is back. It no longer shows as a black circle."
+      ]
+    },
+    {
+      "version": "1.61.0",
+      "date": "2026-12-04",
+      "highlights": [
+        "New animated avatar frames in the Shop: Mahakaal (waving cloth, twinkling sparkles), Chess Master (burning torches, swaying banners, moving pieces) and Rose Petal (floating petals).",
+        "Earn Mahakaal by finishing Rank 1 in the daily ranking 3 times, and Chess Master by completing 50 chess matches. Rose Petal costs 9,999 Gold. Claim again to add more days.",
+        "Moments: tap a photo or video to see it full screen, then swipe down to close. Likes pop in red with a soft sound. Friends and All are now tabs you can swipe between.",
+        "A moment you share now shows as yours with a Shared from note, and you can delete it.",
+        "Rooms open faster, and room levels are shown in the room list. On Home, press back twice to exit."
+      ]
+    },
+    {
+      "version": "1.60.0",
+      "date": "2026-12-04",
+      "highlights": [
+        "You stay signed in until you tap Sign Out. A weak or lost internet connection no longer sends you back to the login page.",
+        "Google sign-in is more reliable: tapping the button twice, taking longer to pick an account, or a weak signal no longer shows an error."
+      ]
+    },
+    {
+      "version": "1.59.0",
+      "date": "2026-12-04",
+      "highlights": [
+        "Umbrella Love gift now plays the original HD video full screen with its own music, and its edges softly fade into the room.",
+        "Smaller app download: the Android app is about 8 MB lighter."
+      ]
+    },
+    {
+      "version": "1.58.0",
+      "date": "2026-12-04",
+      "highlights": [
+        "New gift: Umbrella Love (49,999 gold). A glowing umbrella opens over the room, hearts burst out and \"I Love You\" lights up for 9 seconds, with its own music. The room stays visible behind it.",
+        "Family Champion Frame: the blue light that swept over the frame is gone, and the frame now fits closer around the profile picture."
+      ]
+    },
+    {
+      "version": "1.57.0",
+      "date": "2026-12-04",
+      "highlights": [
+        "Dark Mode: the Equip / Unequip buttons in Inventory & Shop and BFF Tags are easy to read again.",
+        "Room chat text is a little bigger and easier to read (Android app).",
+        "Home banner: the Early Access bonus now shows 20K gold."
+      ]
+    },
+    {
+      "version": "1.56.0",
+      "date": "2026-12-04",
+      "highlights": [
+        "Mentor and Siblings tags show and animate again in the Inventory tags list (Android app)."
+      ]
+    },
+    {
+      "version": "1.55.0",
+      "date": "2026-12-04",
+      "highlights": [
+        "New gift: Mystic Wave (39,999 gold). A glowing cosmic ship sails over the whole room on rainbow waves for 3 seconds with its own music, and the room stays visible behind it.",
+        "Room passkey: removing or changing the passkey in Room settings works again (Android app).",
+        "Chats (Android app): the chat list is more compact, including pinned chats, and the chat window is a little bigger and easier to read.",
+        "The Confident tag glows brighter, then softly fades. In video rooms the bulb now fades the room light down and up smoothly.",
+        "Family photos are now private and load through secure links."
+      ]
+    },
+    {
+      "version": "1.54.0",
+      "date": "2026-12-03",
+      "highlights": [
+        "New Family Champion Frame: every week the family's top member in activeness and the top member in gold donated each earn it for 7 days. The family chat announces the winners, the frame lands in their Inventory as \"Earned through Family\" and a second win adds 7 more days after the first ends. It shows in the Shop as \"Earn through Family Contributions\".",
+        "Family Members page (Android app): a Daily / Weekly menu next to Activeness and Gold donated shows today's or this week's numbers, highest first. Daily starts from 0 every day.",
+        "New family levels: Lv.1 at 10,000 activeness, then activeness and gold donated together up to Lv.5 (250,000 activeness and 150,000 gold), with progress bars on the family profile. Families can now add a family photo, and you can send gifts to yourself.",
+        "Family notifications: new family messages and activity pop up with a sound, the Chats tab shows one count for chats, family and groups, and every member can mute family notifications from the family menu.",
+        "Smoother Android app: big emojis in chats, a more compact chat window, the Voice Rooms header stays in place while a small quick swipe changes tag pages, visitors show the last 3 days, and Online Users has a small arrow to see everyone."
+      ]
+    },
+    {
+      "version": "1.53.0",
+      "date": "2026-12-03",
+      "highlights": [
+        "Family gifts (Android app): tap the gift icon next to any member on the Members page, pick a gift and send it. The family chat opens, the gift plays for everyone there and stays in the chat as a gift card.",
+        "Gifting is a family activity: every 5 gold you gift gives you and your family 1 activeness. Each member's activeness shows on the Members page, and the family now levels up with activeness (Lv.2 at 1,000 up to Lv.10 at 300,000).",
+        "Send photos and GIFs in the family chat with the new picture button (videos are not allowed).",
+        "Family chat is instant: messages show on every member's phone right away.",
+        "Swipe left or right on Chats · Family · Groups to switch between them, with a smooth slide."
+      ]
+    },
+    {
+      "version": "1.52.0",
+      "date": "2026-12-03",
+      "highlights": [
+        "SnowBall emote redone (Android app) with Zoro himself: he bends down, digs both gloves into the snow and packs a snowball, stands up, swings his arm back and throws it with his whole body, in one smooth animation.",
+        "The snowball now bursts into real snow on your tag partner: a powder puff, flying snow lumps and snow sliding down the photo, with a throw whoosh and a soft snowball hit sound.",
+        "Swiping between room pages on the Friends and room lists is smooth again, with no empty gap while the next page slides in."
+      ]
+    },
+    {
+      "version": "1.51.0",
+      "date": "2026-12-03",
+      "highlights": [
+        "New SnowBall emote (Android app): Zoro scoops up a snowball and throws it at your tag partner on the seat next to you, with a snowy splash and sound. It shows in Seat reactions while a tag partner sits beside you.",
+        "Notifications: a soft sound for every notification, pop-ups for tag invites and tag break requests (Accept or Decline right there), and new notifications are highlighted the first time you open the Notifications page.",
+        "Fire avatar frames stay on the photo everywhere: in rooms, video rooms, game seats and while scrolling settings.",
+        "Tag lines only join the two seats of a pair and no longer flash across the room when someone changes seat.",
+        "A cleaner profile card in rooms: Add friend is now a simple icon next to the gift."
+      ]
+    },
+    {
+      "version": "1.50.0",
+      "date": "2026-12-03",
+      "highlights": [
+        "Families are here (Android app 1.50.0): in Chats > Family, create your own family for 20,000 gold with a name, description and crest, or browse families and apply to join one.",
+        "Inside your family: a live family chat, daily tasks for activeness, gold donations to the Family Fund, members with Leader, Deputy and Admin roles, family news, and Manage for applications and settings. Your family also shows on your profile.",
+        "The Android app now uses the same version number as the website."
+      ]
+    },
+    {
+      "version": "1.49.0",
+      "date": "2026-12-03",
+      "highlights": [
+        "Rooms open complete: the orange spinner shows while a room loads, then the room appears at once with its seats, people and photos ready. Tab switches show the same spinner.",
+        "Room levels 1 to 10 each have their own look, from stone to glowing gold, on the room header, in settings and on every Voice Rooms list.",
+        "Moments: see who liked a moment (newest first, tap a name to open the profile), and delete your own moment from the top-right corner.",
+        "Fire and other avatar frames no longer blink, chats show friends' avatar frames, and pinned chats get a filled pin.",
+        "A more compact music panel, YouTube results and the playlist stay under the YouTube tab, the Confident tag glows inside the lock itself, and Online Users opens instantly."
+      ]
+    },
+    {
+      "version": "1.48.0",
+      "date": "2026-12-03",
+      "highlights": [
+        "Android app 2.4: download or update the app from inside the app. What's New has an Android App card with a Download APK button, showing your installed version.",
+        "Home shows the same download bar once for every new app version, right above What's New. The download runs in the app with progress on the button, then the installer opens by itself."
+      ]
+    },
+    {
+      "version": "1.47.0",
+      "date": "2026-12-03",
+      "highlights": [
+        "Android app 2.3: new BFF tag Confident, a padlock and key that stays still while its purple glow switches on and off, joined on the seats by a soft purple line.",
+        "Bro has new art: blue crossed swords that rock and flash a glint, with a blue line between the seats.",
+        "The butterfly tag is now called Blissful. Existing butterfly bonds stay as they are."
+      ]
+    },
+    {
+      "version": "1.46.0",
+      "date": "2026-12-03",
+      "highlights": [
+        "Android app 2.2: chats are live. Messages, seen ticks, photos and voice notes show up instantly, photos appear the moment you pick them, and voice notes play as soon as you tap.",
+        "A smaller, neater room profile card: new Add friend button, smaller gift button, Leave seat inside the card, and the menu no longer shakes the card.",
+        "Charms go up the moment a gift is sent, on the person's card and on the room level.",
+        "Room polish: friend tags show only for people in seats right next to each other, the music panel has a Favorite tab that stays highlighted, a smaller Join button, and the Room Users list keeps one size with four people per view.",
+        "The floating room window can be flicked across the screen, @mentions put the cursor at the end, and pinned chats get their own soft shade in light and dark mode."
+      ]
+    },
+    {
+      "version": "1.45.0",
+      "date": "2026-12-03",
+      "highlights": [
+        "Android app 2.1: new pop-up notifications for messages, room invites and add requests, in a soft red card you can tap to open or swipe away. Follow a room invite or Add a friend right from the card.",
+        "Invite friends from room settings now lists your friends, while inviting someone to a seat lists only the people inside the room.",
+        "Rooms open straight on their own theme, with no flash of a different background first.",
+        "Room profile cards: the chat button shows for every friend, and avatar frames now show in full instead of being cut off.",
+        "Voice Rooms: every tag page under All and every room picture is ready in advance, so swiping between pages is instant."
+      ]
+    },
+    {
+      "version": "1.44.0",
+      "date": "2026-12-03",
+      "highlights": [
+        "New Android app 2.0: rooms, chats and tabs open instantly, and the room list shows straight away when you open Voice Rooms.",
+        "Voice Rooms: new sub-tabs under All (Friends, PK, Music, Video, Game, Auction) that you swipe between with your finger, a gliding highlight on the selected tab, room levels on the list, and busy rooms first.",
+        "Room music has three tabs: YouTube search, Library (songs played in rooms) and My Songs (tap the heart to save a song).",
+        "Home: a coloured notification bell with your unread count, a count on Daily Tasks when a reward is ready, a new See all for Online Users, and a lively Open rooms icon.",
+        "Smoother play: Carrom shots reach every player almost instantly, the room PiP opens the room from anywhere in the app, and the Post moment box opens with the keyboard at once."
+      ]
+    },
+    {
+      "version": "1.43.0",
+      "date": "2026-12-01",
+      "highlights": [
+        "Three new BFF tags: Mentor (the graduation cap's tassel swings), Siblings (a handshake that shakes) and Bro (crossed swords with flickering red lightning and a red bond line on the seats). Every tag now shows at the same size.",
+        "Improved chats: the chat box sits right on the keyboard, opens and closes instantly, and Enter adds a new line while the Send button sends. Chats open straight at the newest message and scroll smoothly.",
+        "Chat extras: long-press a message to stick an emoji reaction on it, record voice notes instantly right inside the chat box, and pick emojis from a panel that takes the keyboard's place.",
+        "Conversations: pinned and other chats in one list (pinned chats in light orange), invitations show at the top of your chats, and the whole inbox is ready as soon as you open it.",
+        "Cooler phone: decorations and animations across the app now use far less of the phone's graphics power, and they pause after 20 seconds without a touch."
+      ]
+    },
+    {
+      "version": "1.42.0",
+      "date": "2026-11-30",
+      "highlights": [
+        "Rooms open faster: tap a room and it opens fully ready, with the loading spinner staying on the room list.",
+        "Cooler phones in voice rooms: turning your mic off now fully releases the microphone, voice uses less data, and the app does much less work while it is in the background.",
+        "Room polish: square room level, clean entry and online-count labels, popups without background blur, a smaller music popup that toggles from its floating icon, and the gift panel shows two full rows.",
+        "Zoro's archery emote now shoots a flying arrow that bursts hearts and flowers over the next seat, and the Imposter game lives in the Games menu.",
+        "Fixes: rooms keep your join and follow, game players stay active, admins who unjoin lose admin, tags return to their seats after PK, and leaving a Home game in the background ends it so the other player wins."
+      ]
+    },
+    {
+      "version": "1.41.0",
+      "date": "2026-11-30",
+      "highlights": [
+        "Carrom striker and coins now move 15% slower after every shot for more controlled gameplay."
+      ]
+    },
+    {
+      "version": "1.40.0",
+      "date": "2026-11-29",
+      "highlights": [
+        "New Tic Tac Toe on Home: play 3×3, 5×5 or 6×6 for free or for gold, invite your friends, talk with mic and speaker while you play, or watch a friend's game from Online Users.",
+        "Tic Tac Toe and Chess are now in voice rooms too: pick a board or timer, play for free or a gold entry, and see the leaderboard after every round with Re-match or Exit."
+      ]
+    },
+    {
+      "version": "1.39.0",
+      "date": "2026-11-29",
+      "highlights": [
+        "New PK battles in voice rooms: Blue vs Pink gifting duels in 1V1 or 4V4, with a live glassy score bar, timer, top 3 supporters for each team and a winner popup. Every 5 Gold gifted adds 1 point.",
+        "New premium gift “I Am in Love” with a fully animated couple, plus the new Inferno Fire Ring avatar frame in the Shop.",
+        "Smoother rooms: seat changes, gifts, emotes and chat now appear for everyone almost instantly, gift, emote and contributor panels open instantly, and rooms no longer flash or flicker.",
+        "Fresh looks: Ranking has a new dark green theme, opens instantly and shows profiles right inside Ranking, and the Voice Room tab has a new dark red theme."
+      ]
+    },
+    {
+      "version": "1.38.0",
+      "date": "2026-11-28",
+      "highlights": [
+        "Fixed the Android app closing when you take a seat in a voice room.",
+        "Minimizing a room to the floating mini window and opening it again is now much smoother, even on low-end phones, with no flicker on return."
+      ]
+    },
+    {
+      "version": "1.37.0",
+      "date": "2026-11-25",
+      "highlights": [
+        "Rooms now run much cooler and use less battery on Android while keeping all avatar frame animations continuous and chat scrolling smooth.",
+        "Silent rooms now let your phone screen and power saver rest normally, while active speech, mic, music, and video stay live."
+      ]
+    },
+    {
+      "version": "1.36.0",
+      "date": "2026-11-25",
+      "highlights": [
+        "Android APK version checks and update popups now stay synced with the latest build.",
+        "Download APK links in the update banner and What’s New now open cleanly on Android and show your installed version."
+      ]
+    },
+    {
+      "version": "1.35.0",
+      "date": "2026-11-25",
+      "highlights": [
+        "Voice rooms keep the screen awake only when your mic, incoming voice audio, or a song/video is actively playing.",
+        "Room music playback and search results run smoothly with fixed-height search panels and no flicker.",
+        "Minimized rooms use a compact rounded-square popup with smoother transitions and steady BFF tags on re-entry.",
+        "Room effects and sounds reuse bounded on-device caching to cut battery drain and heat."
+      ]
+    },
+    {
+      "version": "1.34.0",
+      "date": "2026-11-25",
+      "highlights": [
+        "Moment comment keyboards close when sending or tapping outside, and reopen when the comment field is tapped again.",
+        "The post box appears only on your own profile Moments and opens above the keyboard like the Home posting popup.",
+        "Profile Moments videos now autoplay with the same decoded-frame reveal as Discover."
+      ]
+    },
+    {
+      "version": "1.33.0",
+      "date": "2026-11-25",
+      "highlights": [
+        "Discover now opens Friends Moments by default, with an All dropdown and the latest 50 photo, video, text and shared Moments in one vertical feed.",
+        "Pull down to refresh; viewed Moments leave your Discover feed after two hours without removing profile posts.",
+        "Discover videos autoplay with decoded-frame reveal; each Moment has a profile-Moments arrow and non-friends show Add.",
+        "Home’s Moments posting box now opens above the phone keyboard; tapping outside restores the original box and closes the keyboard."
+      ]
+    },
+    {
+      "version": "1.32.0",
+      "date": "2026-11-25",
+      "highlights": [
+        "Switching between Voice, Video, and Auction rooms now updates smoothly and right away for everyone already in the room without having to exit and rejoin."
+      ]
+    },
+    {
+      "version": "1.31.0",
+      "date": "2026-11-25",
+      "highlights": [
+        "Voice room inner-column seats now line up evenly across both rows.",
+        "Room and Drawing chats scroll independently, with stable older messages and lighter animated frames and Auction highlights.",
+        "Back-to-mini-player and restore now animate the same mounted room without replacing it mid-transition; seats, chat and media retain their size."
+      ]
+    },
+    {
+      "version": "1.30.0",
+      "date": "2026-11-25",
+      "highlights": [
+        "BFF seat tags (Confident and Besties) now sit higher, aligned with the top of the seats, and both use the same slightly smaller size for a cleaner look."
+      ]
+    },
+    {
+      "version": "1.29.0",
+      "date": "2026-11-25",
+      "highlights": [
+        "New Besties BFF tag in Inventory with a transparent heart-gem ribbon, mutual >1,000 Guard eligibility, and private Official congratulations on acceptance.",
+        "One active BFF tag per pair: send a Break request right from the tag request window and confirm in Invitations before switching tags.",
+        "Besties sitting side by side in Voice or Video rooms now share a flowing animated ribbon waving upward from below; Auction rooms stay excluded."
+      ]
+    },
+    {
+      "version": "1.28.0",
+      "date": "2026-11-25",
+      "highlights": [
+        "Inventory now has BFF Tags: send Confident requests when both users have more than 1,000 Guard points toward each other, then equip accepted bonds.",
+        "Accept or decline BFF requests in Invitations; acceptance sends private Official congratulations to both users.",
+        "Confident partners on neighboring Voice or Video seats share an animated butterfly wave; Auction rooms remain unchanged."
+      ]
+    },
+    {
+      "version": "1.27.0",
+      "date": "2026-11-25",
+      "highlights": [
+        "Room controls now use matching icon sizes, unframed green-on speaker and mic icons, and bolder four dots.",
+        "Quick Chat now has rounded rectangular corners and smoother opening and closing without a shrinking editor or shadow flash."
+      ]
+    },
+    {
+      "version": "1.26.0",
+      "date": "2026-11-25",
+      "highlights": [
+        "Room bottom bar: a slimmer Quick Chat box now fits closely between the mic and photo, with evenly spaced, vertically centered controls.",
+        "Speaker and mic now have a glass-metal finish: green when on and neutral metallic when off."
+      ]
+    },
+    {
+      "version": "1.25.0",
+      "date": "2026-11-25",
+      "highlights": [
+        "Profiles now have a compact Protect box with top supporter photos and a full-page Guard Ranking with refreshed transparent podium cards.",
+        "Guard points now combine gift charms and daily Protect: Protect another profile once each day for 50 points, with updated totals and supporter rankings."
+      ]
+    },
+    {
+      "version": "1.24.0",
+      "date": "2026-11-25",
+      "highlights": [
+        "New app icon: the glowing microphone and flame artwork now shows on your Android home screen, app drawer and install sheet.",
+        "Room bottom bar: the reaction button is now a plain round smiley, and the speaker, mic, quick chat, photo, smiley, gift and four-dots buttons are slightly larger and easier to tap.",
+        "Voice room seats: the two inner seats of each row now sit further apart with a wider gap between them, so the layout reads cleaner and stays fixed."
+      ]
+    },
+    {
+      "version": "1.23.0",
+      "date": "2026-11-24",
+      "highlights": [
+        "Room chat and private messages now appear instantly as you send them, with inline retry if a message fails and a New messages pill when scrolling back through chat.",
+        "Smoother 60fps scrolling, faster tab switching, a lighter room mini-player with quick audio mute, a new Low-end device mode in Settings, and an automatic Reconnecting indicator when your connection drops."
+      ]
+    },
+    {
+      "version": "1.22.0",
+      "date": "2026-11-24",
+      "highlights": [
+        "Inbox and private chats now open instantly from cache with 60fps smooth scrolling, live Voice/Video/Auction/Game Follow badges on chat rows, and instant single, double, and blue circle seen ticks (even while inside a game).",
+        "Chats now include a slide-in Themes panel in the top-right menu with Light, Dark, Gradient, Colorful backgrounds and 6 chat bubble styles with live preview, tap-and-hold emoji reactions on received messages, and 24-hour auto-clear for Official Inbox messages."
+      ]
+    },
+    {
+      "version": "1.21.0",
+      "date": "2026-11-24",
+      "highlights": [
+        "Quick Chat is now locked directly inside the room dock so it never shifts or drifts when minimizing a room, returning from mini-player, or switching room types."
+      ]
+    },
+    {
+      "version": "1.20.0",
+      "date": "2026-11-24",
+      "highlights": [
+        "Room levels now go up to Level 10, with bold level numbers next to the room name that grow stronger in look as your room levels up.",
+        "Quick Chat now opens smoothly attached to your phone's default keyboard without resizing seats or video, stays behind all room sliders, and closes cleanly with no dark flash.",
+        "Active rooms now keep your screen awake while voice, mic, music, or video is running, Room Settings swipe-down stays inside the popup, avatar frames stay sharp across room switches, and the dock features a colorful gift icon."
+      ]
+    },
+    {
+      "version": "1.19.0",
+      "date": "2026-11-24",
+      "highlights": [
+        "All rooms (Voice, Video, and Auction) now stay rock-steady when swiping in any direction, eliminating accidental screen shake while keeping room chat smoothly scrollable.",
+        "Room Settings now opens smoothly without flickering and uses the same unified background surface as the Gift Slider."
+      ]
+    },
+    {
+      "version": "1.18.0",
+      "date": "2026-11-24",
+      "highlights": [
+        "Auction Rooms now feature dedicated Auction-only stage themes in Room Settings (Crimson, Sapphire, Emerald, Gold Noir, and Imperial), separate from Voice and Video themes.",
+        "Auction stage now adds a glowing animated VIP block, extra space above the Target seat, a Target Partner seat via Room Settings, and a live spotlight toggle beside the Host.",
+        "Change Room Type is now inside the bottom 4-dots menu across all room types with a 1-row translucent slider that closes on swipe down."
+      ]
+    },
+    {
+      "version": "1.17.0",
+      "date": "2026-11-24",
+      "highlights": [
+        "New Auction Room is now live under Change room type with luxury velvet sofa seating, glowing stage podiums, top-left Host seat, spotlight Auction Target seat, 3 VIP seats, and 6 floor seats.",
+        "All Voice Room features — live chat, quick chat, voice mic, music, gifts, reactions, and moderation — work seamlessly inside Auction Rooms."
+      ]
+    },
+    {
+      "version": "1.16.0",
+      "date": "2026-11-24",
+      "highlights": [
+        "New Lotus & Butterfly animated avatar frame is now available in Settings → Inventory → Shop for 6,000 Gold.",
+        "Purchased frames appear right away in My Inventory with Equip/Unequip and sync live across Voice Room seats."
+      ]
+    },
+    {
+      "version": "1.15.0",
+      "date": "2026-11-24",
+      "highlights": [
+        "Mini room minimize, restore, and edge-dragging now run with lighter GPU transitions and zero room re-renders for smoother 60fps performance on Android.",
+        "Background blur and continuous effects pause automatically during mini room movement and resume cleanly once settled."
+      ]
+    },
+    {
+      "version": "1.14.0",
+      "date": "2026-11-24",
+      "highlights": [
+        "Minimizing a room on Back now animates swiftly and smoothly without lag, and dragging the mini room along screen edges snaps cleanly.",
+        "Updated Android full-screen display support so the Home background flows behind both the top status bar and bottom navigation buttons."
+      ]
+    },
+    {
+      "version": "1.13.0",
+      "date": "2026-11-24",
+      "highlights": [
+        "Gift window now lets you pick one user at a time, Gift All, or the new Seat Users option to gift seated members only.",
+        "All Users and Seat Users gift messages in room chat now show a View details link that opens a left-side popup with each user’s gold received."
+      ]
+    },
+    {
+      "version": "1.12.0",
+      "date": "2026-11-24",
+      "highlights": [
+        "Online Users room badges now shine with dark green (Voice), dark red (Video), and dark blue (Game) glowing rounded boxes.",
+        "Settings → What’s New now has a permanent Download APK button at the top with the latest Android version number."
+      ]
+    },
+    {
+      "version": "1.11.0",
+      "date": "2026-11-24",
+      "highlights": [
+        "Settings → What’s New now has a permanent Download APK button at the top with the latest Android version number.",
+        "Home now shows What’s New right under Mewolf with the top 2 highlights from every new release."
+      ]
+    },
+    {
+      "version": "1.10.0",
+      "date": "2026-11-24",
+      "highlights": [
+        "Android now runs edge-to-edge in full screen so the Home background flows behind both the top status bar and bottom navigation panel.",
+        "Top time/battery icons and bottom navigation buttons stay crisp and clear while headers, bottom tabs, and keyboards avoid overlap."
+      ]
+    },
+    {
+      "version": "1.9.0",
+      "date": "2026-11-24",
+      "highlights": [
+        "Live rooms now minimize into a smooth, movable in-app PiP window that snaps along the screen edges.",
+        "Pressing the phone Back button inside a room shrinks it to in-app PiP instead of closing the app.",
+        "Pressing Back from tabs and pages now returns inside Mewolf instead of minimizing the app.",
+        "Your PiP screen position, last tab, and gift/emote visuals are saved on your device for faster access."
+      ]
+    },
+    {
+      "version": "1.8.0",
+      "date": "2026-11-24",
+      "highlights": [
+        "Video gift and seat emote animations play directly without a black screen or image flash.",
+        "Rooms open faster, the gift panel opens right away, and mobile scrolling feels smoother.",
+        "Audio keeps playing when switching away while background video effects pause automatically.",
+        "The Android APK update banner only shows for older app versions and stays hidden when closed.",
+        "Notifications open reliably and alert you for Official Inbox messages instead of new moment posts.",
+        "Posting a moment from Home shows a “Moment posted” message without leaving Home.",
+        "Home now features an animated steaming tea cup next to Mewolf."
+      ]
+    },
+    {
+      "version": "1.7.0",
+      "date": "2026-11-24",
+      "highlights": [
+        "Scrolling pauses decorative effects for a smoother swipe.",
+        "Android Google sign-in returns to Mewolf with the new APK.",
+        "The new Android APK requests up to 120 Hz on supported screens."
+      ]
+    },
+    {
+      "version": "1.6.0",
+      "date": "2026-11-23",
+      "highlights": [
+        "Home bell opens your notifications; tap an item to open and clear it.",
+        "Get alerts for moment likes, comments and new moments from friends.",
+        "Moments opens with comments visible and the post box fixed at the bottom.",
+        "Tap outside an open moment post box to close it and clear your draft.",
+        "Discover shows Add beside new people; video sound starts on and remembers your choice.",
+        "Smoother Moments scrolling, mobile chat Delete and room invitations.",
+        "Home shows four metallic online-user boxes with left-right swiping."
+      ]
+    },
+    {
+      "version": "1.5.0",
+      "date": "2026-11-23",
+      "highlights": [
+        "Your selected gift now has a gold highlight.",
+        "Your own seat profile no longer shows Add Friend.",
+        "Opening Chat from a seat keeps your room minimized."
+      ]
+    },
+    {
+      "version": "1.4.0",
+      "date": "2026-11-23",
+      "highlights": [
+        "Swipe an Official Inbox message to clear it.",
+        "Seat profile cards show photos and roles instantly.",
+        "Settings closes with a swipe down; pages go back with a swipe left.",
+        "Sign Out now uses a swipe-to-confirm button.",
+        "Visitors show as a row of 5 photos with a full list page."
+      ]
+    },
+    {
+      "version": "1.3.0",
+      "date": "2026-11-22",
+      "highlights": [
+        "Room lists and chats load faster.",
+        "Ranking top 3 have new animated frames."
+      ]
+    },
+    {
+      "version": "1.2.0",
+      "date": "2026-11-22",
+      "highlights": [
+        "The app opens faster without long waits.",
+        "Rooms open as soon as they are ready."
+      ]
+    },
+    {
+      "version": "1.1.0",
+      "date": "2026-11-22",
+      "highlights": [
+        "Official messages now appear in your Inbox.",
+        "Multiple gift animations play together.",
+        "Room arrivals show below the seats."
+      ]
+    },
+    {
+      "version": "1.0.0",
+      "date": "2026-11-22",
+      "highlights": [
+        "New What’s New tile on Home.",
+        "Profile photos fit perfectly in the circle.",
+        "Live active-user count in rooms."
+      ]
+    }
+  ]
+}
